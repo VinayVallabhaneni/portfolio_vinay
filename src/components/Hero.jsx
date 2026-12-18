@@ -22,20 +22,20 @@ export default function Hero() {
       <div className="pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full bg-cyan-500/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 top-40 h-80 w-80 rounded-full bg-violet-500/20 blur-3xl" />
 
-      <div className="relative mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1.15fr_1fr]">
-        <div>
+      <div className="relative mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)] items-center gap-12 lg:grid-cols-[1.15fr_1fr]">
+        <div className="min-w-0">
           <span className="glass inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-medium">
             <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
             Open to new opportunities
           </span>
 
-          <h1 className="mt-6 font-display text-4xl font-bold leading-[1.1] tracking-tight text-slate-900 dark:text-white sm:text-6xl">
+          <h1 className="mt-6 font-display text-[2.1rem] font-bold leading-[1.1] tracking-tight text-slate-900 dark:text-white min-[400px]:text-4xl sm:text-6xl">
             Hi, I'm <span className="text-gradient">{profile.name.split(' ')[0]}</span>.
             <br />
             I build things that scale.
           </h1>
 
-          <p className="mt-5 h-8 font-mono text-lg text-cyan-600 dark:text-cyan-300">
+          <p className="mt-5 min-h-[3.5rem] font-mono text-base text-cyan-600 dark:text-cyan-300 sm:min-h-8 sm:text-lg">
             &gt; {typed}
             <span className="animate-blink">▍</span>
           </p>
@@ -69,9 +69,9 @@ export default function Hero() {
         </div>
 
         {/* Code card */}
-        <div className="relative animate-float">
+        <div className="relative min-w-0 animate-float">
           <div className="absolute -inset-1 rounded-3xl bg-gradient-to-r from-cyan-400 to-violet-500 opacity-30 blur-xl" />
-          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#0d1426] shadow-2xl">
+          <div className="relative min-w-0 overflow-hidden rounded-2xl border border-white/10 bg-[#0d1426] shadow-2xl">
             <div className="flex items-center gap-2 border-b border-white/10 px-4 py-3">
               <span className="h-3 w-3 rounded-full bg-red-400/80" />
               <span className="h-3 w-3 rounded-full bg-amber-400/80" />

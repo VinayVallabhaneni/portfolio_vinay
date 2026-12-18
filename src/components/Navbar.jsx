@@ -68,17 +68,25 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <div className="glass mx-4 mt-2 rounded-2xl p-3 md:hidden">
+        <div className="mx-4 mt-2 rounded-2xl border border-slate-200 bg-white/95 p-3 shadow-xl backdrop-blur-xl dark:border-white/10 dark:bg-[#0f172a]/95 md:hidden">
           {links.map(([id, label]) => (
             <a
               key={id}
               href={`#${id}`}
               onClick={() => setOpen(false)}
-              className="block rounded-lg px-3 py-2.5 text-sm font-medium hover:bg-slate-500/10"
+              className="block rounded-lg px-3 py-3 text-sm font-medium hover:bg-slate-500/10"
             >
               {label}
             </a>
           ))}
+          <a
+            href={profile.resumeUrl}
+            download
+            onClick={() => setOpen(false)}
+            className="mt-2 block rounded-lg bg-gradient-to-r from-cyan-400 to-violet-500 px-3 py-3 text-center text-sm font-semibold text-slate-900"
+          >
+            Download Resume
+          </a>
         </div>
       )}
     </header>

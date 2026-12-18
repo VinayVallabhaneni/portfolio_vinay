@@ -13,9 +13,9 @@ export default function Contact() {
         </p>
         <a
           href={`mailto:${profile.email}`}
-          className="relative mt-8 inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-400 to-violet-500 px-6 py-3 font-semibold text-slate-900 shadow-lg shadow-cyan-500/20 transition hover:-translate-y-0.5"
+          className="relative mt-8 inline-flex max-w-full items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-400 to-violet-500 px-4 py-3 text-sm font-semibold text-slate-900 shadow-lg shadow-cyan-500/20 transition hover:-translate-y-0.5 sm:px-6 sm:text-base"
         >
-          <Mail size={18} /> {profile.email}
+          <Mail size={18} className="shrink-0" /> <span className="break-all">{profile.email}</span>
         </a>
         <div className="relative mt-8 flex justify-center gap-5 text-slate-500 dark:text-slate-400">
           <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="transition hover:text-cyan-500"><Github size={22} /></a>
