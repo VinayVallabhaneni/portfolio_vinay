@@ -8,6 +8,7 @@ const links = [
   ['skills', 'Skills'],
   ['experience', 'Experience'],
   ['projects', 'Projects'],
+  ['certifications', 'Certificates'],
   ['contact', 'Contact'],
 ]
 const ids = ['home', ...links.map(([id]) => id)]

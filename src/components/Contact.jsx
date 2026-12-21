@@ -4,7 +4,7 @@ import { profile } from '../data/content'
 
 export default function Contact() {
   return (
-    <Section id="contact" eyebrow="05 / contact" title="Let's work together">
+    <Section id="contact" eyebrow="06 / contact" title="Let's work together">
       <div className="glass relative overflow-hidden rounded-3xl p-8 text-center sm:p-14">
         <div className="pointer-events-none absolute -top-20 left-1/2 h-48 w-96 -translate-x-1/2 rounded-full bg-gradient-to-r from-cyan-400/30 to-violet-500/30 blur-3xl" />
         <p className="relative mx-auto max-w-xl text-lg">

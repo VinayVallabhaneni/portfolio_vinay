@@ -12,6 +12,9 @@ npm run dev
 All text lives in `src/data/content.js`. Update your LinkedIn and GitHub links there first.
 Your resume PDF is in `public/` (the "Download CV" button uses it).
 
+## Certificates
+Edit the `certificates` list in `src/data/content.js`. Set `url` for each card (SQL Basic and Intermediate have none yet). Cards without a url are shown but not clickable.
+
 ## Push to Git
 ```bash
 git init

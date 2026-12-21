@@ -26,10 +26,22 @@ export const summary = [
 ]
 
 export const stats = [
-  { value: '3+', label: 'Years experience' },
-  { value: '8+', label: 'Microservices shipped' },
-  { value: '2', label: 'Live products' },
-  { value: 'AWS', label: 'Cloud deployed' },
+  { to: 3, suffix: '+', label: 'Years experience' },
+  { to: 8, suffix: '+', label: 'Microservices shipped' },
+  { to: 2, suffix: '', label: 'Live products' },
+  { to: 8, suffix: '', label: 'HackerRank certificates' },
+]
+
+// type: 'skill' (green) or 'role' (blue). Leave url '' if you don't have the link yet.
+export const certificates = [
+  { title: 'SQL (Basic)', type: 'skill', url: '' },
+  { title: 'SQL (Intermediate)', type: 'skill', url: '' },
+  { title: 'SQL (Advanced)', type: 'skill', url: 'https://www.hackerrank.com/certificates/a4f67b5c4d51' },
+  { title: 'Frontend Developer (React)', type: 'role', url: 'https://www.hackerrank.com/certificates/f8273bb58d59' },
+  { title: 'Java (Basic)', type: 'skill', url: 'https://www.hackerrank.com/certificates/9dcabd7aa910' },
+  { title: 'REST API (Intermediate)', type: 'skill', url: 'https://www.hackerrank.com/certificates/12556b807b5b' },
+  { title: 'Software Engineer Intern', type: 'role', url: 'https://www.hackerrank.com/certificates/e1563284ebb0' },
+  { title: 'Software Engineer', type: 'role', url: 'https://www.hackerrank.com/certificates/9d277d939a0d' },
 ]
 
 export const skills = [
